@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ara351</AssemblyName>
+    <RootNamespace>Ara351</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Deterministic>true</Deterministic>
+    <RestoreSources></RestoreSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Racional.cs" />
+    <Compile Include="Matriz.cs" />
+    <Compile Include="Algebra.cs" />
+    <Compile Include="Exponencial.cs" />
+    <Compile Include="Raizes.cs" />
+    <Compile Include="Json.cs" />
+    <Compile Include="Svg.cs" />
+    <Compile Include="Demo.cs" />
+    <Compile Include="Web.cs" />
+    <Compile Include="Cli.cs" />
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+</Project>
