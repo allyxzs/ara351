@@ -3,7 +3,7 @@
   <text x="380.00" y="38.00" fill="#e6edf3" font-family="monospace" font-size="22" font-weight="bold" text-anchor="middle">A simetria infinitesimal</text>
   <text x="380.00" y="62.00" fill="#8b949e" font-family="monospace" font-size="14" text-anchor="middle">raízes de A2 (sl3) e diagramas de Dynkin de posto 2</text>
   <text x="195.00" y="92.00" fill="#e6edf3" font-family="monospace" font-size="16" text-anchor="middle">raízes de A2</text>
-  <text x="565.00" y="92.00" fill="#8b949e" font-family="monospace" font-size="16" text-anchor="middle">Dynkin: A2 · B2 · G2</text>
+  <text x="565.00" y="92.00" fill="#e6edf3" font-family="monospace" font-size="16" text-anchor="middle">Dynkin: A2 · B2 · G2</text>
   <line x1="70.00" y1="240.00" x2="320.00" y2="240.00" stroke="#30363d" stroke-width="1.00"/>
   <line x1="195.00" y1="115.00" x2="195.00" y2="365.00" stroke="#30363d" stroke-width="1.00"/>
   <circle cx="195.00" cy="240.00" r="105" fill="none" stroke="#30363d" stroke-width="1"/>
