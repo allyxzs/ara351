@@ -1,0 +1,3 @@
+# Linguagem principal do repositório: C#.
+*.cs linguist-detectable=true linguist-language=C#
+*.csproj linguist-detectable=false
