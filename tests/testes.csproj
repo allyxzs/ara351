@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>testes</AssemblyName>
+    <RootNamespace>Ara351</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Deterministic>true</Deterministic>
+    <RestoreSources></RestoreSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/Racional.cs" Link="Racional.cs" />
+    <Compile Include="../src/Matriz.cs" Link="Matriz.cs" />
+    <Compile Include="../src/Algebra.cs" Link="Algebra.cs" />
+    <Compile Include="../src/Exponencial.cs" Link="Exponencial.cs" />
+    <Compile Include="../src/Raizes.cs" Link="Raizes.cs" />
+    <Compile Include="../src/Json.cs" Link="Json.cs" />
+    <Compile Include="../src/Svg.cs" Link="Svg.cs" />
+    <Compile Include="../src/Demo.cs" Link="Demo.cs" />
+    <Compile Include="../src/Web.cs" Link="Web.cs" />
+    <Compile Include="../src/Cli.cs" Link="Cli.cs" />
+    <Compile Include="Testes.cs" />
+  </ItemGroup>
+</Project>
